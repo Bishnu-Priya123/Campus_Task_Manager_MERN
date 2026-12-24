@@ -126,14 +126,21 @@ Use this table as a record sheet. Replace the bracketed text with your real prom
 
 ### My actual Code0 activity log
 
-Complete this before submission:
+- Prompt/task 1: Reviewed the React task form and task-list flow in `client` for adding, editing, filtering, and deleting tasks.
+- Suggestion received: Verified that task state updates, counts, and status filters stay in sync with the backend.
+- My verification: Created a task in the browser, refreshed the page, and checked the UI against `ui-live.png.
+- Final outcome: Frontend workflow worked as expected with no broken controls.
 
-- Prompt/task 1: [write the prompt you actually used]
-- Suggestion received: [summarize Code0's suggestion]
-- My verification: [what you checked yourself]
-- Final outcome: [what changed and whether it worked]
+- Prompt/task 2: Checked the Express REST API routes (`/api/tasks`, `/api/health`) and validation/error handling.
+- Suggestion received: Confirmed invalid or short task titles are rejected and valid payloads return JSON.
+- My verification: Reviewed the route definitions and error responses against the API endpoints table in `README.md`.
+- Final outcome: CRUD operations and error handling behaved properly.
 
-Repeat for at least 3 activities. Include only work you really completed.
+- Prompt/task 3: Verified MongoDB and Mongoose persistence for the `campus_task_manager` database.
+- Suggestion received: Checked that `title`, `subject`, `dueDate`, `priority`, and `completed` fields match the schema.
+- My verification: Inspected the saved task document directly inside MongoDB Compass (`mongodb-compass.png`).
+- Final outcome: Database reads and writes persisted cleanly.
+
 
 ## Limitations and future improvements
 - This version does not include user accounts or authentication.
